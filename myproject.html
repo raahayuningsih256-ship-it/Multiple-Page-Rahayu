@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Project</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    html, body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+      padding-top: 120px;
+    }
+    
+    .container {
+      max-width: 1200px;
+      margin: 20px auto;
+      padding: 0px;
+    }
+    
+    header {
+      background-color: #f8c8dc;
+      color: #000;
+      padding-bottom: 10px;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      position: fixed;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    
+    .logo {
+      text-align: center;
+      font-size: 18px;
+      font-weight: 600;
+      padding: 20px 0 10px;
+    }
+    
+    .navbar {
+      text-align: center;
+      padding: 10px 0;
+      background-color: #f8c8dc;
+    }
+
+    .nav-list {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 0;
+      padding: 0;
+    }
+    
+    .nav-link {
+      color: #000;
+      text-decoration: none;
+      padding: 10px;
+      transition: background-color 0.3s;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+    
+    .nav-link:hover {
+      background-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .project {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    .project-card {
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+      padding: 20px;
+      width: 300px;
+      text-align: center;
+    }
+
+    .project-card img {
+      width: 100%;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+
+    .project-title {
+      font-weight: bold;
+      font-size: 16px;
+      color: #d30000;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 10px;
+    }
+    
+    .project-title:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      background-color: #ffffff;
+      padding: 20px 15px;
+      margin: 10px auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    }
+    
+    section h2 {
+      color: #f8c8dc;
+      margin-bottom: 20px;
+      border-left: 4px solid #f8c8dc;
+      padding-left: 12px;
+      font-size: 18px;
+    }
+    
+    footer {
+      background-color: #f8c8dc;
+      color: #000;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 40px;
+      font-size: 14px;
+    }
+
+    @media (max-widht: 480px) {
+      .project {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .project-card {
+        width: 90%;
+      }
+    }
+    
+    @media(max-width: 768px) {
+      header .container {
+        flex-direction: column;
+        text-align: center;
+      }
+      
+      header nav ul {
+        padding-top: 10px;
+      }
+      
+      header li {
+        display: block;
+        padding: 10px 0;
+      }
+
+    .layanan-list {
+        flex-direction: column;
+      }
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav class="navbar">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="about.html">About Me</a></li>
+          <li><a class="nav-link" href="myproject.html">My Project</a></li>
+          <li><a class="nav-link" href="mycontact.html">My Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="project">
+      <div class="project-card">
+        <a href="https://www.instagram.com/reel/DGb6WPnBQpu/?igsh=MTJnZzczam81MzU1NQ=="
+        target="_blank"
+        class="project-title">Making a Bouquet from Used Items</a>
+        <img src="bunga.jpg" alt="Making a Bouquet from Used Items">
+        <p>In this project, we created a flower bouquet from recycled paper. It turns out that items often considered trash can become beautiful and valuable decorations 🌸♻️</p>
+      </div>
+
+      <div class="project-card">
+        <a href="https://www.instagram.com/reel/DGb6WPnBQpu/?igsh=MTJnZzczam81MzU1NQ=="
+        target="_blank"
+        class="project-title">Making a Cloth from Scrap Fabric</a>
+        <img src="lap.png" alt="Making a Cloth from Scrap Fabric">
+        <p>We transform scrap fabric into everyday rags/mats. Not only is it economical, but it's also environmentally friendly! ✂️🧵</p>
+      </div>
+
+      <div class="project-card">
+        <a href="https://youtu.be/ml_rAc5RSv0?si=Sb923tIjcs6SMhQB"
+        target="_blank"
+        class="project-title">How to Login to GitHub</a>
+        <img src="GitHub-logo.png" alt="How to Login to GitHub">
+        <p>In this project, I've created a simple and easy-to-follow GitHub login tutorial video, specifically for beginners. Let's start learning to code without any hassle! 🚀</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p> &copy; 2025 My Website. Rahayu</p>
+  </footer>
+</body>
+</html>

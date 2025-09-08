@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Contact</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f9f9f9;
+      color: #000;
+      padding-top: 120px;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 0 20px;
+    }
+
+    header {
+      position: fixed; top: 0; left: 0; right: 0;
+      background-color: #f8c8dc;
+      color: #000;
+      padding-bottom: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      z-index: 1000;
+    }
+    .navbar {
+      text-align: center;
+      padding: 10px 0;
+    }
+    .nav-list {
+      list-style: none;
+      display: flex; justify-content: center; gap: 10px;
+    }
+    .nav-link {
+      color: #000;
+      text-decoration: none;
+      padding: 10px;
+      border-radius: 5px;
+      transition: background-color .3s;
+      font-size: 14px;
+    }
+    .nav-link:hover {
+      background-color: rgba(255,255,255,0.3);
+    }
+
+    /* Layout dua kolom */
+    .contact-wrapper {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      background-color: #f8c9dc;
+      padding: 20px;
+      border-radius: 10px;
+      margin: 10px 0;
+    }
+    .contact-form, .contact-info {
+      flex: 1;
+      min-width: 300px;
+      background-color: white;
+      padding: 20px;
+      border-radius: 8px;
+    }
+    .contact-info {
+      background-color: #f8c9dc;
+      color: #000;
+    }
+
+    .contact-form h2, .contact-info h2 {
+      margin-bottom: 15px;
+    }
+    .contact-form label {
+      display: block;
+      margin-top: 10px;
+      font-size: 14px;
+      color: #000;
+    }
+    .contact-form input, .contact-form textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #000;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+    .contact-form button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      background-color: #f8c8dc;
+      color: #000;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 15px;
+    }
+    .contact-form button:hover {
+      background-color: #f8c8dc;
+    }
+
+    /* Responsif untuk Google Maps */
+    .map-responsive {
+      position: relative;
+      padding-bottom: 56.25%; /* Rasio 16:9 */
+      height: 0;
+      overflow: hidden;
+      border-radius: 8px;
+    }
+    .map-responsive iframe {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      border: 0;
+    }
+
+    footer {
+      background-color: #f8c8dc;
+      color: #000;
+      text-align: center;
+      padding: 14px;
+    }
+    
+    @media(max-width: 768px) {
+      header .container {
+        flex-direction: column;
+        text-align: center;
+      }
+      
+      header nav ul {
+        padding-top: 10px;
+      }
+      
+      header li {
+        display: block;
+        padding: 10px 0;
+      }
+      
+      .layanan-list {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <ul class="nav-list">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="about.html">About Me</a></li>
+        <li><a class="nav-link" href="myproject.html">My Project</a></li>
+        <li><a class="nav-link" href="mycontact.html">My Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="mycontact">
+      <div class="contact-wrapper">
+        <!-- Kolom kiri: Form -->
+        <div class="contact-form">
+          <h2>Send Your Request</h2>
+          <form action="https://formspree.io/f/xzzakodq" method="POST">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="youremail@gmail.com" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+
+            <button type="submit">Send</button>
+          </form>
+        </div>
+
+        <!-- Kolom kanan: Map dan kontak -->
+        <div class="contact-info">
+          <h2>Reach Me</h2>
+          <div class="map-responsive">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.0657430697065!2d106.6831672!3d-6.2550694!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69fa5176bf82ab%3A0x21a7ef318612963c!2sKantor%20Kelurahan%20Pondok%20Kacang%20Barat!5e0!3m2!1sid!2sid!4v1754921581856!5m2!1sid!2sid"
+              allowfullscreen
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+          <p>Email : raahayuningsih256@gmail.com</p>
+          <p>Instagram : ayuutriiningsih</p>
+          <p>Phone: +62 858-9410-3078</p>
+          <p>Address: Jl. AMD Raya RT003/RW001 No 67, Pondok Kacang Barat</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 My Website. Rahayu
+  </footer>
+</body>
+</html>

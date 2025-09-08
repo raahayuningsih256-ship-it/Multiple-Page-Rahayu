@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Me</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f9f9f9;
+      color: #000;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+      padding-top: 120px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 0 20px;
+    }
+
+    header {
+      background-color: #f8c8dc;
+      color: #000;
+      padding-bottom: 10px;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      position: fixed;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .logo {
+      text-align: center;
+      font-size: 18px;
+      font-weight: 600;
+      padding: 20px 0 10px;
+    }
+
+    .navbar {
+      text-align: center;
+      padding: 10px 0;
+      background-color: #f8c8dc;
+    }
+
+    .nav-list {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-link {
+      color: #000;
+      text-decoration: none;
+      padding: 10px;
+      transition: background-color 0.3s;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    .nav-link:hover {
+      background-color: rgba(255, 255, 255, 0.2);
+    }
+
+    section {
+      background-color: #ffffff;
+      padding: 20px 15px;
+      margin: 10px auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    }
+
+    section h2 {
+      color: #f8c8dc;
+      margin-bottom: 20px;
+      border-left: 4px solid #f8c8dc;
+      padding-left: 12px;
+      font-size: 18px;
+    }
+
+    #about img {
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+    .about-content .english {
+      margin-bottom: 40px;
+    }
+
+    body {
+      margin: 0;
+      padding: 20px;
+      background-color: #f8c8dc;
+      font-family: sans-serif;
+    }
+
+    .gallery-container {
+      display: flex;
+      overflow-x: auto;
+      gap: 15px;
+      padding: 10px;
+      background-color: #f8c8dc;
+      border-radius: 10px;
+    }
+
+    .photo {
+      min-width: 200px;
+      height: 300px;
+      flex-shrink: 0;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    .photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Optional: Scrollbar styling */
+    .gallery-container::-webkit-scrollbar {
+      height: 8px;
+    }
+
+    .gallery-container::-webkit-scrollbar-thumb {
+      background: #888;
+      border-radius: 10px;
+    }
+
+    .gallery-container::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    footer {
+      background-color: #f8c8dc;
+      color: #000;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 40px;
+      font-size: 14px;
+    }
+
+    @media(max-width: 768px){
+      header nav ul {
+        padding-top: 10px;
+      }
+
+      header li {
+        display: block;
+        padding: 10 px 0;
+      }
+
+      .layanan-list {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav class="navbar">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="about.html">About Me</a></li>
+          <li><a class="nav-link" href="myproject.html">My Project</a></li>
+          <li><a class="nav-link" href="mycontact.html">My Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about">
+      <div class="about-content">
+          <p>
+            Hi, I'm Tri Rahayu, a RPL student whose daily life is filled with coding, errors, and assignments that seem to keep coming in nonstop. 
+            Sometimes I wonder, "Is this major really right for me?" Because even one small typo can make everything go wrong—it's incredibly tiring. 
+            But I also realize that this is all part of the learning process and figuring out what I truly want. 
+            Behind the complexity of assignments and the sudden errors, there's one thing that always reduces my stress: NCT. At first, I just watched it casually, but over time, it became a powerful mood booster. 
+            I really like Jaemin and Haechan—two very different characters, but they both have their own way of making me smile. I don't know what the future holds, but at least now I have something that makes my days a little lighter. 
+            I also have family and friends who, even though I don't always show it, have a significant impact on my daily life. Family sometimes provides encouragement in their own way, and friends are also fun—you can chat with them, laugh with them, or join them in doing assignments together. 
+            Yes, even though I don't really like talking about things like that, their presence makes everything feel less heavy. 
+            Coding can be annoying, assignments can be dizzying, but as long as there are small things that calm my heart—like NCT, and the people I secretly love—I think I can still keep going.
+          </p>
+      </div>
+
+      <div class="gallery-container">
+        <div class="photo"><img src="me.jpg" alt="Foto 1"></div> 
+        <div class="photo"><img src="family.jpg" alt="Foto 2"></div>
+        <div class="photo"><img src="family2.jpg" alt="Foto 3"></div>
+        <div class="photo"><img src="friend1.jpg" alt="Foto 4"></div>
+        <div class="photo"><img src="friend2.jpg" alt="Foto 5"></div>
+        <div class="photo"><img src="friend3.jpg" alt="Foto 6"></div>
+        <div class="photo"><img src="friend4.jpg" alt="Foto 7"></div>
+        <div class="photo"><img src="friend5.jpg" alt="Foto 8"></div>
+        <div class="photo"><img src="friend6.jpg" alt="Foto 9"></div>
+        <div class="photo"><img src="friend7.jpg" alt="Foto 10"></div>
+        <div class="photo"><img src="friend8.jpg" alt="Foto 11"></div> 
+        <div class="photo"><img src="friend9.jpg" alt="Foto 12"></div> 
+        <div class="photo"><img src="friend10.jpg" alt="Foto 13"></div> 
+      </div>
+
+    </section>
+  </main>
+
+  <footer>
+    <p> &copy; 2025 My Website. Rahayu</p>
+  </footer>
+</body>
+</html>
